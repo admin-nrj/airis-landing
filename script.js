@@ -103,7 +103,7 @@ $('form').onsubmit = async e => {
   let copied = true;
   try { await navigator.clipboard.writeText(text); } catch { copied = false; }
   const a = document.createElement('a');
-  a.href = 'https://t.me/' + TELEGRAM; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Открыть @' + TELEGRAM;
+  a.href = 'https://t.me/' + TELEGRAM; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Открыть @AirisBot';
   $('sent').replaceChildren(copied ? 'Остался один шаг: текст заявки скопирован, вставьте его в чат. ' : 'Остался один шаг: отправьте этот текст в чат. ', a);
   if (!copied) { const q = document.createElement('span'); q.className = 'copy'; q.textContent = text; $('sent').append(q); }
 };
