@@ -310,15 +310,18 @@ select{appearance:none;padding-right:44px;background:linear-gradient(45deg,trans
   .herald{display:block;position:static;z-index:0;width:min(56vw,330px);margin:auto 0 auto auto}
   .phone{display:none}
 }
-/* Высокий экран: добавляем сам диалог */
-@media(max-width:860px) and (min-height:840px){
-  .herald{width:min(48vw,300px)}
-  .phone{display:block;width:100%;max-width:440px;margin:0 auto -14px;padding:0;background:none;box-shadow:none}
+/* Диалог есть на всех телефонах, крылатое сообщение — когда хватает высоты */
+@media(max-width:860px) and (min-height:521px){
+  .phone{display:block;width:100%;max-width:440px;margin:auto auto -8px;padding:0;background:none;box-shadow:none}
   .ph-top{display:none}
-  .log{min-height:158px;padding:0;background:none}
-  .log .msg{font-size:15.5px;box-shadow:0 6px 18px #0a183833}
+  .log{height:146px;min-height:0;padding:0;background:none}
+  .log .msg{font-size:14.5px;padding:9px 13px;max-width:90%;box-shadow:0 6px 18px #0a183833}
   .log .msg.out{background:var(--night)}
 }
+@media(max-width:860px) and (min-height:521px) and (max-height:749px){.hero{--st:19svh}.herald{display:none}}
+@media(max-width:860px) and (min-height:750px){.hero{--st:clamp(140px,21svh,250px)}.herald{width:min(38vw,300px)}}
+@media(max-width:860px) and (min-height:840px){.hero{--st:clamp(140px,23svh,250px)}.herald{width:min(46vw,300px)}.log{height:158px}.log .msg{font-size:15.5px;padding:10px 14px}}
+
 /* Телефон на боку */
 @media(max-height:520px) and (min-width:521px){
   .nav{top:8px;min-height:0;padding:5px 5px 5px 16px}.nav .btn{display:inline-flex;min-height:40px}
@@ -331,4 +334,4 @@ select{appearance:none;padding-right:44px;background:linear-gradient(45deg,trans
   .herald{display:block;position:static;width:100%;margin-top:4px}
   .phone{display:none}
 }
-@media(max-width:860px) and (min-height:521px) and (max-height:600px){.herald{width:44vw;margin-bottom:-24px}}
+@media(max-width:340px) and (min-height:521px){.log{height:172px}}
