@@ -335,3 +335,12 @@ select{appearance:none;padding-right:44px;background:linear-gradient(45deg,trans
   .phone{display:none}
 }
 @media(max-width:340px) and (min-height:521px){.log{height:172px}}
+
+/* Переключатель языка */
+.lang{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-inline:-10px;border-radius:12px;font-size:15px;font-weight:700;text-decoration:none}
+.lang:hover{background:var(--sky-2)}
+@media(max-width:1080px){.lang{margin-left:auto}.nav .btn{margin-left:0}}
+@media(max-width:600px){.lang{margin-inline:0}.clock{padding-right:0}.nav{gap:12px}}
+@media(max-height:520px) and (min-width:521px){.lang{margin-left:auto}.clock{margin-left:0}}
+/* Английская надпись на плашке длиннее русской */
+:lang(en) .herald text:last-of-type{font-size:27px}
