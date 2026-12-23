@@ -94,7 +94,7 @@ let next = 0;
 });
 
 // Заявка: копирует текст и предлагает вставить его в чат. Для отправки на сервер замените тело обработчика на fetch()
-const TELEGRAM = 'AirisBot';
+const TELEGRAM = 'airis_official_bot';
 $('form').onsubmit = async e => {
   e.preventDefault();
   const d = new FormData(e.target);
