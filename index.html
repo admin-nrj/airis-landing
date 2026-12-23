@@ -1,147 +1,1110 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AIris (Айрис) — ИИ-администраторы для бизнеса под ключ</title>
-<meta name="description" content="AIris (Айрис) отвечает на сообщения, рассказывает об услугах и записывает клиентов в ваше расписание, даже ночью. MAX, Telegram и сайт. Запуск под ключ.">
-<meta name="theme-color" content="#143a80">
-<meta property="og:title" content="AIris — ИИ-администраторы для бизнеса под ключ">
-<meta property="og:description" content="AIris (Айрис) отвечает на сообщения, рассказывает об услугах и записывает клиентов в ваше расписание, даже ночью. MAX, Telegram и сайт. Запуск под ключ.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -4 66 66'%3E%3Cpath d='M29 12h22a9 9 0 0 1 9 9v31L48 42H29a9 9 0 0 1-9-9V21a9 9 0 0 1 9-9z' fill='%231c4a96'/%3E%3Cg transform='translate(46 32) scale(.3)' fill='%23ff6f4f' stroke='%23fff' stroke-width='9' stroke-linejoin='round' paint-order='stroke'%3E%3Cpath d='M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z'/%3E%3Cpath d='M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z'/%3E%3Cpath d='M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AIris (Айрис) — ИИ-администраторы для бизнеса под ключ</title>
+    <meta name="description"
+          content="AIris (Айрис) отвечает на сообщения, рассказывает об услугах и записывает клиентов в ваше расписание, даже ночью. MAX, Telegram и сайт. Запуск под ключ.">
+    <meta name="theme-color" content="#143a80">
+    <meta property="og:title" content="AIris — ИИ-администраторы для бизнеса под ключ">
+    <meta property="og:description"
+          content="AIris (Айрис) отвечает на сообщения, рассказывает об услугах и записывает клиентов в ваше расписание, даже ночью. MAX, Telegram и сайт. Запуск под ключ.">
+    <link rel="icon"
+          href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -4 66 66'%3E%3Cpath d='M29 12h22a9 9 0 0 1 9 9v31L48 42H29a9 9 0 0 1-9-9V21a9 9 0 0 1 9-9z' fill='%231c4a96'/%3E%3Cg transform='translate(46 32) scale(.3)' fill='%23ff6f4f' stroke='%23fff' stroke-width='9' stroke-linejoin='round' paint-order='stroke'%3E%3Cpath d='M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z'/%3E%3Cpath d='M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z'/%3E%3Cpath d='M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z'/%3E%3C/g%3E%3C/svg%3E">
+    <link rel="stylesheet" href="fonts/fonts.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="nav">
-  <a class="logo" href="#top"><svg viewBox="-3 5 66 48" aria-hidden="true"><path d="M29 12h22a9 9 0 0 1 9 9v31L48 42H29a9 9 0 0 1-9-9V21a9 9 0 0 1 9-9z" fill="#1c4a96"/><g transform="translate(46 32) scale(.3)" fill="#ff6f4f" stroke="#fff" stroke-width="9" stroke-linejoin="round" paint-order="stroke"><path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z"/><path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z"/><path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z"/></g></svg>AIris</a>
-  <div class="clock" aria-hidden="true"><i></i><span id="clock">22:15</span></div>
-  <nav aria-label="Разделы"><a href="#umeet">Что умеет</a><a href="#primery">Примеры</a><a href="#zapusk">Запуск</a><a href="#smeta">Смета</a><a href="#voprosy">Вопросы</a></nav>
-  <a class="btn" href="#demo">Попробовать на себе</a>
+    <a class="logo" href="#top">
+        <svg viewBox="-3 5 66 48" aria-hidden="true">
+            <path d="M29 12h22a9 9 0 0 1 9 9v31L48 42H29a9 9 0 0 1-9-9V21a9 9 0 0 1 9-9z" fill="#1c4a96"/>
+            <g transform="translate(46 32) scale(.3)" fill="#ff6f4f" stroke="#fff" stroke-width="9"
+               stroke-linejoin="round" paint-order="stroke">
+                <path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z"/>
+                <path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z"/>
+                <path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z"/>
+            </g>
+        </svg>
+        AIris</a>
+    <div class="clock" aria-hidden="true"><i></i><span id="clock">22:15</span></div>
+    <nav aria-label="Разделы"><a href="#umeet">Что умеет</a><a href="#primery">Примеры</a><a href="#zapusk">Запуск</a><a
+            href="#smeta">Смета</a><a href="#voprosy">Вопросы</a></nav>
+    <a class="btn" href="#demo">Попробовать на себе</a>
 </header>
 
 <main id="main">
-<section class="band hero" id="top">
-  <div class="hero-text">
-    <h1><span class="nb">Больше заказов.</span> <span class="nb">Меньше пропущенных</span> обращений.</h1>
-    <p class="lead">AIris (Айрис) — ИИ-администраторы для бизнеса под ключ. Отвечают в чатах, рассказывают об услугах и приносят вам готовую запись, даже ночью.</p>
-    <div class="acts"><a class="btn" href="#demo">Попробовать на себе</a><a class="link" href="#primery">Посмотреть диалоги</a></div>
-    <dl class="facts"><div><dt>На связи</dt><dd>24/7</dd></div><div><dt>Где отвечает</dt><dd>MAX, Telegram, сайт</dd></div></dl>
-  </div>
-  <svg class="herald" viewBox="0 0 440 250" aria-hidden="true"><path d="M168 112h230a24 24 0 0 1 24 24v104l-40-34H168a24 24 0 0 1-24-24v-46a24 24 0 0 1 24-24z" fill="#ff6f4f"/><text x="238" y="152" font-size="22">Новая запись</text><text x="238" y="186" font-size="32">завтра, 18:30</text><g transform="translate(222 176) scale(1.42 1.72)"><path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/><path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#b9dcff"/><path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#7fb4ec"/></g></svg>
-  <div class="phone" id="phone">
-    <div class="ph-top"><span class="ava" id="hAva" aria-hidden="true">А</span><div><b id="hName">Автосервис</b><span>отвечает AIris</span></div><time>22:15</time></div>
-    <div class="log" id="hLog"><p class="msg out">Можно завтра на диагностику после шести?</p><p class="msg in">Есть время в 18:30 и 19:00. Когда вам удобнее?</p></div>
-  </div>
-  <svg class="street" id="night" viewBox="0 0 2990 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="299" width="3000" height="41" fill="var(--road)"/><g class="shop" data-i="0"><rect x="0" y="100" width="220" height="200" fill="var(--wall2)"/><rect x="-4" y="92" width="228" height="12" fill="var(--trim)"/><rect x="22" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="72" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="122" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="172" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="16" y="162" width="188" height="30" rx="4" fill="var(--sign)"/><text x="110.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Пекарня</text><rect x="16" y="198" width="126" height="92" fill="var(--glass)"/><rect x="77" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="152" y="198" width="52" height="102" fill="var(--door)"/><rect x="160" y="208" width="36" height="48" fill="var(--glass)"/><rect x="151" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="178" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M12.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M36.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M61.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M85.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M110.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M134.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M159.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M183.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path class="beam" d="M16 300h126l26 40h-178z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="220" y="50" width="230" height="250" fill="var(--wall)"/><rect x="216" y="42" width="238" height="12" fill="var(--trim)"/><rect x="242" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="295" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="349" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="402" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="242" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="295" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="349" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="402" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="236" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="335.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Аптека</text><rect x="236" y="198" width="136" height="92" fill="var(--glass)"/><rect x="302" y="198" width="4" height="92" fill="var(--wall)"/><rect x="382" y="198" width="52" height="102" fill="var(--door)"/><rect x="390" y="208" width="36" height="48" fill="var(--glass)"/><rect x="381" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="408" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M232.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M257.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M283.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M309.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M335.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M360.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M386.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M412.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M236 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="450" y="120" width="210" height="180" fill="var(--wall2)"/><rect x="446" y="112" width="218" height="12" fill="var(--trim)"/><rect x="466" y="162" width="178" height="30" rx="4" fill="var(--sign)"/><text x="555.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Цветы</text><rect x="466" y="198" width="116" height="92" fill="var(--glass)"/><rect x="522" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="592" y="198" width="52" height="102" fill="var(--door)"/><rect x="600" y="208" width="36" height="48" fill="var(--glass)"/><rect x="591" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="618" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M462.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M485.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M508.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M531.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M555.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M578.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M601.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M624.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path class="beam" d="M466 300h116l26 40h-168z" fill="#ffe59a"/></g><g class="shop" data-i="4"><rect x="660" y="110" width="240" height="190" fill="var(--wall)"/><rect x="656" y="102" width="248" height="12" fill="var(--trim)"/><rect x="676" y="162" width="208" height="30" rx="4" fill="var(--sign)"/><text x="780.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Салон красоты</text><rect x="676" y="198" width="146" height="92" fill="var(--glass)"/><rect x="747" y="198" width="4" height="92" fill="var(--wall)"/><rect x="832" y="198" width="52" height="102" fill="var(--door)"/><rect x="840" y="208" width="36" height="48" fill="var(--glass)"/><rect x="831" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="858" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M672.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M699.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M726.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M753.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M780.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M807.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M834.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M861.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path class="beam" d="M676 300h146l26 40h-198z" fill="#ffe59a"/></g><g class="shop" data-i="2"><rect x="900" y="38" width="230" height="262" fill="var(--wall2)"/><rect x="896" y="30" width="238" height="12" fill="var(--trim)"/><rect x="922" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="975" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1029" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1082" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="922" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="975" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1029" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1082" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="916" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="1015.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Ветклиника</text><rect x="916" y="198" width="136" height="92" fill="var(--glass)"/><rect x="982" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="1062" y="198" width="52" height="102" fill="var(--door)"/><rect x="1070" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1061" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="1088" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M912.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M937.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M963.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M989.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1015.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1040.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1066.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1092.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M916 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop on" data-i="1"><rect x="1130" y="115" width="270" height="185" fill="var(--wall)"/><rect x="1126" y="107" width="278" height="12" fill="var(--trim)"/><rect x="1146" y="162" width="238" height="30" rx="4" fill="var(--sign)"/><text x="1265.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Автосервис</text><rect x="1146" y="198" width="176" height="92" fill="var(--glass)"/><rect x="1146" y="224" width="176" height="3" fill="var(--wall)"/><rect x="1146" y="246" width="176" height="3" fill="var(--wall)"/><rect x="1146" y="268" width="176" height="3" fill="var(--wall)"/><rect x="1332" y="198" width="52" height="102" fill="var(--door)"/><rect x="1340" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1331" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="1358" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M1142.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1172.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path d="M1203.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1234.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path d="M1265.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1295.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path d="M1326.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1357.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path class="beam" d="M1146 300h176l26 40h-228z" fill="#ffe59a"/></g><g class="shop" data-i="3"><rect x="1400" y="32" width="240" height="268" fill="var(--wall2)"/><rect x="1396" y="24" width="248" height="12" fill="var(--trim)"/><rect x="1422" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1479" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1535" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1592" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1422" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1479" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1535" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1592" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1416" y="162" width="208" height="30" rx="4" fill="var(--sign)"/><text x="1520.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Стоматология</text><rect x="1416" y="198" width="146" height="92" fill="var(--glass)"/><rect x="1487" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="1572" y="198" width="52" height="102" fill="var(--door)"/><rect x="1580" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1571" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="1598" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M1412.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1439.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1466.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1493.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1520.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1547.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1574.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1601.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path class="beam" d="M1416 300h146l26 40h-198z" fill="#ffe59a"/></g><g class="shop" data-i="5"><rect x="1640" y="95" width="230" height="205" fill="var(--wall)"/><rect x="1636" y="87" width="238" height="12" fill="var(--trim)"/><rect x="1662" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1715" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1769" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1822" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1656" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="1755.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Медцентр</text><rect x="1656" y="198" width="136" height="92" fill="var(--glass)"/><rect x="1722" y="198" width="4" height="92" fill="var(--wall)"/><rect x="1802" y="198" width="52" height="102" fill="var(--door)"/><rect x="1810" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1801" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="1828" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M1652.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1677.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1703.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1729.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1755.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1780.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1806.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1832.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M1656 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop" data-i="6"><rect x="1870" y="60" width="240" height="240" fill="var(--wall2)"/><rect x="1866" y="52" width="248" height="12" fill="var(--trim)"/><rect x="1892" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1949" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2005" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2062" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1886" y="162" width="208" height="30" rx="4" fill="var(--sign)"/><text x="1990.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Детский центр</text><rect x="1886" y="198" width="146" height="92" fill="var(--glass)"/><rect x="1957" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="2042" y="198" width="52" height="102" fill="var(--door)"/><rect x="2050" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2041" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="2068" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M1882.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1909.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1936.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1963.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1990.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M2017.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M2044.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M2071.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path class="beam" d="M1886 300h146l26 40h-198z" fill="#ffe59a"/></g><g class="shop" data-i="7"><rect x="2110" y="105" width="220" height="195" fill="var(--wall)"/><rect x="2106" y="97" width="228" height="12" fill="var(--trim)"/><rect x="2126" y="162" width="188" height="30" rx="4" fill="var(--sign)"/><text x="2220.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Фитнес-клуб</text><rect x="2126" y="198" width="126" height="92" fill="var(--glass)"/><rect x="2187" y="198" width="4" height="92" fill="var(--wall)"/><rect x="2262" y="198" width="52" height="102" fill="var(--door)"/><rect x="2270" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2261" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="2288" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M2122.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2146.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M2171.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2195.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M2220.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2244.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M2269.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2293.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path class="beam" d="M2126 300h126l26 40h-178z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="2330" y="45" width="230" height="255" fill="var(--wall2)"/><rect x="2326" y="37" width="238" height="12" fill="var(--trim)"/><rect x="2352" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2405" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2459" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2512" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2352" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2405" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2459" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2512" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2346" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="2445.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Кафе</text><rect x="2346" y="198" width="136" height="92" fill="var(--glass)"/><rect x="2412" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="2492" y="198" width="52" height="102" fill="var(--door)"/><rect x="2500" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2491" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="2518" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M2342.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2367.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2393.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2419.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2445.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2470.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2496.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2522.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M2346 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="2560" y="110" width="210" height="190" fill="var(--wall)"/><rect x="2556" y="102" width="218" height="12" fill="var(--trim)"/><rect x="2576" y="162" width="178" height="30" rx="4" fill="var(--sign)"/><text x="2665.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Оптика</text><rect x="2576" y="198" width="116" height="92" fill="var(--glass)"/><rect x="2632" y="198" width="4" height="92" fill="var(--wall)"/><rect x="2702" y="198" width="52" height="102" fill="var(--door)"/><rect x="2710" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2701" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="2728" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M2572.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2595.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M2618.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2641.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M2665.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2688.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M2711.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2734.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path class="beam" d="M2576 300h116l26 40h-168z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="2770" y="65" width="230" height="235" fill="var(--wall2)"/><rect x="2766" y="57" width="238" height="12" fill="var(--trim)"/><rect x="2792" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2845" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2899" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2952" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2786" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="2885.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Книги</text><rect x="2786" y="198" width="136" height="92" fill="var(--glass)"/><rect x="2852" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="2932" y="198" width="52" height="102" fill="var(--door)"/><rect x="2940" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2931" y="222" width="54" height="17" rx="3" fill="#fff"/><text x="2958" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text><path d="M2782.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2807.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2833.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2859.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2885.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2910.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2936.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2962.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M2786 300h136l26 40h-188z" fill="#ffe59a"/></g></svg>
-</section>
+    <section class="band hero" id="top">
+        <div class="hero-text">
+            <h1><span class="nb">Больше заказов.</span> <span class="nb">Меньше пропущенных</span> обращений.</h1>
+            <p class="lead">AIris (Айрис) — ИИ-администраторы для бизнеса под ключ. Отвечают в чатах, рассказывают об
+                услугах и приносят вам готовую запись, даже ночью.</p>
+            <div class="acts"><a class="btn" href="#demo">Попробовать на себе</a><a class="link" href="#primery">Посмотреть
+                диалоги</a></div>
+            <dl class="facts">
+                <div>
+                    <dt>На связи</dt>
+                    <dd>24/7</dd>
+                </div>
+                <div>
+                    <dt>Где отвечает</dt>
+                    <dd>MAX, Telegram, сайт</dd>
+                </div>
+            </dl>
+        </div>
+        <svg class="herald" viewBox="0 0 440 250" aria-hidden="true">
+            <path d="M168 112h230a24 24 0 0 1 24 24v104l-40-34H168a24 24 0 0 1-24-24v-46a24 24 0 0 1 24-24z"
+                  fill="#ff6f4f"/>
+            <text x="238" y="152" font-size="22">Новая запись</text>
+            <text x="238" y="186" font-size="32">завтра, 18:30</text>
+            <g transform="translate(222 176) scale(1.42 1.72)">
+                <path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/>
+                <path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#b9dcff"/>
+                <path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#7fb4ec"/>
+            </g>
+        </svg>
+        <div class="phone" id="phone">
+            <div class="ph-top"><span class="ava" id="hAva" aria-hidden="true">А</span>
+                <div><b id="hName">Автосервис</b><span>отвечает AIris</span></div>
+                <time>22:15</time>
+            </div>
+            <div class="log" id="hLog"><p class="msg out">Можно завтра на диагностику после шести?</p>
+                <p class="msg in">Есть время в 18:30 и 19:00. Когда вам удобнее?</p></div>
+        </div>
+        <svg class="street" id="night" viewBox="0 0 2990 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+            <rect y="299" width="3000" height="41" fill="var(--road)"/>
+            <g class="shop" data-i="0">
+                <rect x="0" y="100" width="220" height="200" fill="var(--wall2)"/>
+                <rect x="-4" y="92" width="228" height="12" fill="var(--trim)"/>
+                <rect x="22" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="72" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="122" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="172" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="16" y="162" width="188" height="30" rx="4" fill="var(--sign)"/>
+                <text x="110.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Пекарня</text>
+                <rect x="16" y="198" width="126" height="92" fill="var(--glass)"/>
+                <rect x="77" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="152" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="160" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="151" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="178" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M12.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M36.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M61.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M85.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M110.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M134.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M159.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M183.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M16 300h126l26 40h-178z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="220" y="50" width="230" height="250" fill="var(--wall)"/>
+                <rect x="216" y="42" width="238" height="12" fill="var(--trim)"/>
+                <rect x="242" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="295" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="349" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="402" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="242" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="295" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="349" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="402" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="236" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="335.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Аптека</text>
+                <rect x="236" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="302" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="382" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="390" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="381" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="408" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M232.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M257.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M283.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M309.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M335.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M360.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M386.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M412.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M236 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="450" y="120" width="210" height="180" fill="var(--wall2)"/>
+                <rect x="446" y="112" width="218" height="12" fill="var(--trim)"/>
+                <rect x="466" y="162" width="178" height="30" rx="4" fill="var(--sign)"/>
+                <text x="555.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Цветы</text>
+                <rect x="466" y="198" width="116" height="92" fill="var(--glass)"/>
+                <rect x="522" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="592" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="600" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="591" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="618" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M462.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M485.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M508.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M531.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M555.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M578.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M601.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M624.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M466 300h116l26 40h-168z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="4">
+                <rect x="660" y="110" width="240" height="190" fill="var(--wall)"/>
+                <rect x="656" y="102" width="248" height="12" fill="var(--trim)"/>
+                <rect x="676" y="162" width="208" height="30" rx="4" fill="var(--sign)"/>
+                <text x="780.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Салон красоты</text>
+                <rect x="676" y="198" width="146" height="92" fill="var(--glass)"/>
+                <rect x="747" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="832" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="840" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="831" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="858" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M672.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M699.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M726.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M753.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M780.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M807.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M834.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M861.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M676 300h146l26 40h-198z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="2">
+                <rect x="900" y="38" width="230" height="262" fill="var(--wall2)"/>
+                <rect x="896" y="30" width="238" height="12" fill="var(--trim)"/>
+                <rect x="922" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="975" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1029" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1082" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="922" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="975" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1029" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1082" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="916" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1015.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Ветклиника</text>
+                <rect x="916" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="982" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="1062" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1070" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1061" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="1088" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M912.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M937.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M963.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M989.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1015.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1040.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1066.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1092.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M916 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop on" data-i="1">
+                <rect x="1130" y="115" width="270" height="185" fill="var(--wall)"/>
+                <rect x="1126" y="107" width="278" height="12" fill="var(--trim)"/>
+                <rect x="1146" y="162" width="238" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1265.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Автосервис</text>
+                <rect x="1146" y="198" width="176" height="92" fill="var(--glass)"/>
+                <rect x="1146" y="224" width="176" height="3" fill="var(--wall)"/>
+                <rect x="1146" y="246" width="176" height="3" fill="var(--wall)"/>
+                <rect x="1146" y="268" width="176" height="3" fill="var(--wall)"/>
+                <rect x="1332" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1340" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1331" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="1358" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M1142.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1172.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path d="M1203.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1234.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path d="M1265.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1295.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path d="M1326.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1357.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1146 300h176l26 40h-228z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="3">
+                <rect x="1400" y="32" width="240" height="268" fill="var(--wall2)"/>
+                <rect x="1396" y="24" width="248" height="12" fill="var(--trim)"/>
+                <rect x="1422" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1479" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1535" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1592" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1422" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1479" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1535" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1592" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1416" y="162" width="208" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1520.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Стоматология</text>
+                <rect x="1416" y="198" width="146" height="92" fill="var(--glass)"/>
+                <rect x="1487" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="1572" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1580" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1571" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="1598" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M1412.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1439.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1466.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1493.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1520.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1547.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1574.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1601.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1416 300h146l26 40h-198z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="5">
+                <rect x="1640" y="95" width="230" height="205" fill="var(--wall)"/>
+                <rect x="1636" y="87" width="238" height="12" fill="var(--trim)"/>
+                <rect x="1662" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1715" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1769" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1822" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1656" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1755.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Медцентр</text>
+                <rect x="1656" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="1722" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="1802" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1810" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1801" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="1828" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M1652.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1677.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1703.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1729.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1755.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1780.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1806.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1832.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1656 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="6">
+                <rect x="1870" y="60" width="240" height="240" fill="var(--wall2)"/>
+                <rect x="1866" y="52" width="248" height="12" fill="var(--trim)"/>
+                <rect x="1892" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1949" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2005" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2062" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1886" y="162" width="208" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1990.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Детский центр</text>
+                <rect x="1886" y="198" width="146" height="92" fill="var(--glass)"/>
+                <rect x="1957" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="2042" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2050" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2041" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="2068" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M1882.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1909.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1936.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1963.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1990.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M2017.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M2044.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M2071.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1886 300h146l26 40h-198z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="7">
+                <rect x="2110" y="105" width="220" height="195" fill="var(--wall)"/>
+                <rect x="2106" y="97" width="228" height="12" fill="var(--trim)"/>
+                <rect x="2126" y="162" width="188" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2220.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Фитнес-клуб</text>
+                <rect x="2126" y="198" width="126" height="92" fill="var(--glass)"/>
+                <rect x="2187" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="2262" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2270" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2261" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="2288" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M2122.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2146.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M2171.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2195.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M2220.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2244.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M2269.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2293.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2126 300h126l26 40h-178z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="2330" y="45" width="230" height="255" fill="var(--wall2)"/>
+                <rect x="2326" y="37" width="238" height="12" fill="var(--trim)"/>
+                <rect x="2352" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2405" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2459" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2512" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2352" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2405" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2459" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2512" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2346" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2445.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Кафе</text>
+                <rect x="2346" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="2412" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="2492" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2500" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2491" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="2518" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M2342.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2367.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2393.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2419.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2445.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2470.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2496.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2522.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2346 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="2560" y="110" width="210" height="190" fill="var(--wall)"/>
+                <rect x="2556" y="102" width="218" height="12" fill="var(--trim)"/>
+                <rect x="2576" y="162" width="178" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2665.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Оптика</text>
+                <rect x="2576" y="198" width="116" height="92" fill="var(--glass)"/>
+                <rect x="2632" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="2702" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2710" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2701" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="2728" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M2572.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2595.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M2618.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2641.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M2665.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2688.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M2711.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2734.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2576 300h116l26 40h-168z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="2770" y="65" width="230" height="235" fill="var(--wall2)"/>
+                <rect x="2766" y="57" width="238" height="12" fill="var(--trim)"/>
+                <rect x="2792" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2845" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2899" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2952" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2786" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2885.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Книги</text>
+                <rect x="2786" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="2852" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="2932" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2940" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2931" y="222" width="54" height="17" rx="3" fill="#fff"/>
+                <text x="2958" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Закрыто</text>
+                <path d="M2782.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2807.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2833.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2859.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2885.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2910.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2936.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2962.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2786 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+        </svg>
+    </section>
 
-<section class="band pain">
-  <div class="stick"><h2>Свет погас, а&nbsp;сообщения идут</h2>
-    <div class="unread" aria-hidden="true"><p class="msg">Вы ещё работаете?</p><p class="msg">А завтра утром примете?</p><p class="msg">Ладно, поищу других</p></div></div>
-  <ul><li><h3>Чат мигает, а руки заняты</h3><p>Мастер под машиной, врач на приёме. Ответить удаётся через час, а то и на следующий день.</p></li><li><h3>Клиент пишет после работы, а вы уже дома</h3><p>Вечером он садится выбирать, куда поехать. Ответа от вас нет, и он пишет следующим по списку.</p></li><li><h3>День уходит на справки</h3><p>Цена, адрес, как доехать, что взять с собой. Сотрудник повторяет это по кругу и отвлекается от тех, кто уже пришёл.</p></li><li><h3>Запись живёт в трёх местах</h3><p>Что-то в программе, что-то в переписке, что-то на листке у кассы. Свести всё вместе некогда.</p></li></ul>
-</section>
+    <section class="band pain">
+        <div class="stick"><h2>Свет погас, а&nbsp;заказы идут</h2>
+            <div class="unread" aria-hidden="true"><p class="msg">Вы ещё работаете?</p>
+                <p class="msg">А завтра утром примете?</p>
+                <p class="msg">Ладно, поищу других</p></div>
+        </div>
+        <ul>
+            <li><h3>Чат мигает, а руки заняты</h3>
+                <p>Мастер под машиной, врач на приёме. Ответить удаётся через час, а то и на следующий день.</p></li>
+            <li><h3>Клиент пишет после работы, а вы уже дома</h3>
+                <p>Вечером он садится выбирать, куда поехать. Ответа от вас нет, и он пишет следующим по списку.</p>
+            </li>
+            <li><h3>День уходит на справки</h3>
+                <p>Цена, адрес, как доехать, что взять с собой. Сотрудник повторяет это по кругу и отвлекается от тех,
+                    кто уже пришёл.</p></li>
+            <li><h3>Запись живёт в трёх местах</h3>
+                <p>Что-то в программе, что-то в переписке, что-то на листке у кассы. Свести всё вместе некогда.</p></li>
+        </ul>
+    </section>
 
-<section class="band does" id="umeet">
-  <div class="head"><h2>Один разговор&nbsp;— и&nbsp;визит в расписании</h2><p class="lead">Клиент спрашивает обычными словами. AIris отвечает по вашему прайсу и помогает выбрать время.</p></div>
-  <div class="panels">
-    <article class="panel a"><div><p class="msg out">Можно завтра на диагностику после шести?</p><p class="msg in">Есть время в 18:30 и 19:00. Когда вам удобнее?</p><p class="msg out">В 18:30, пожалуйста.</p><p class="msg in">Готово! Ждём вас завтра в 18:30.</p></div><div><h3>Доводит разговор до записи</h3><p>Не просто сообщает цену, а предлагает свободное время и закрепляет его за клиентом.</p></div></article>
-    <article class="panel b"><div><div class="ticket"><small><span>Завтра</span><span>добавлено в 22:15</span></small><b>18:30 — диагностика</b><span>Клиент записан через Telegram</span></div></div><div><h3>Ведёт одно расписание</h3><p>Откуда бы ни написал клиент, визит сразу виден в вашей CRM. Переносить вручную ничего не нужно.</p></div></article>
-    <article class="panel c"><div><p class="msg in">Добрый вечер! Завтра в 18:30 ждём вас на диагностику.</p><p class="msg out">Помню, приеду</p></div><div><h3>Напоминает о визите</h3><p>Пишет клиенту заранее сам. Обзванивать список больше не придётся.</p></div></article>
-    <article class="panel d"><div><p class="msg out">А что входит в диагностику?</p><p class="msg in">Проверка ходовой, тормозов и считывание ошибок. Занимает около часа.</p></div><div><h3>Знает ваш прайс</h3><p>Объясняет, что входит в услугу и сколько она длится, по тем правилам, которые дали вы.</p></div></article>
-    <article class="panel e"><div><div class="report"><b>Наша часть работы</b><span>Настройка</span><span>Серверы</span><span>Контроль работы</span></div></div><div><h3>Не требует айтишника</h3><p>Техническую сторону забираем целиком. От вас нужны прайс, правила записи и ответы на вопросы.</p></div></article>
-  </div>
-</section>
+    <section class="band does" id="umeet">
+        <div class="head"><h2>Один разговор&nbsp;— и&nbsp;визит в расписании</h2>
+            <p class="lead">Клиент спрашивает обычными словами. AIris отвечает по вашему прайсу и помогает выбрать
+                время.</p></div>
+        <div class="panels">
+            <article class="panel a">
+                <div><p class="msg out">Можно завтра на диагностику после шести?</p>
+                    <p class="msg in">Есть время в 18:30 и 19:00. Когда вам удобнее?</p>
+                    <p class="msg out">В 18:30, пожалуйста.</p>
+                    <p class="msg in">Готово! Ждём вас завтра в 18:30.</p></div>
+                <div><h3>Доводит разговор до записи</h3>
+                    <p>Не просто сообщает цену, а предлагает свободное время и закрепляет его за клиентом.</p></div>
+            </article>
+            <article class="panel b">
+                <div>
+                    <div class="ticket"><small><span>Завтра</span><span>добавлено в 22:15</span></small><b>18:30 —
+                        диагностика</b><span>Клиент записан через Telegram</span></div>
+                </div>
+                <div><h3>Ведёт одно расписание</h3>
+                    <p>Откуда бы ни написал клиент, визит сразу виден в вашей CRM. Переносить вручную ничего не
+                        нужно.</p></div>
+            </article>
+            <article class="panel c">
+                <div><p class="msg in">Добрый вечер! Завтра в 18:30 ждём вас на диагностику.</p>
+                    <p class="msg out">Помню, приеду</p></div>
+                <div><h3>Напоминает о визите</h3>
+                    <p>Пишет клиенту заранее сам. Обзванивать список больше не придётся.</p></div>
+            </article>
+            <article class="panel d">
+                <div><p class="msg out">А что входит в диагностику?</p>
+                    <p class="msg in">Проверка ходовой, тормозов и считывание ошибок. Занимает около часа.</p></div>
+                <div><h3>Знает ваш прайс</h3>
+                    <p>Объясняет, что входит в услугу и сколько она длится, по тем правилам, которые дали вы.</p></div>
+            </article>
+            <article class="panel e">
+                <div>
+                    <div class="report"><b>Наша часть работы</b><span>Настройка</span><span>Серверы</span><span>Контроль работы</span>
+                    </div>
+                </div>
+                <div><h3>Не требует айтишника</h3>
+                    <p>Техническую сторону забираем целиком. От вас нужны прайс, правила записи и ответы на вопросы.</p>
+                </div>
+            </article>
+        </div>
+    </section>
 
-<section class="band niche" id="primery">
-  <div class="head"><h2>Одна и та же ночь, два исхода</h2><p class="lead">Выберите дело, похожее на ваше. Диалоги, цены и время здесь придуманы для примера.</p></div>
-  <div class="tabs" id="tabs" role="tablist" aria-label="Вид бизнеса"></div>
-  <div class="vs" id="vs" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
-    <div class="no"><h3>Никто не ответил</h3><p class="msg"><span id="q1"></span><small>21:40</small></p><p class="silence">11 часов 20 минут тишины</p><div><strong>Вы открылись в 9:00</strong><p id="why"></p></div></div>
-    <div class="yes"><h3>Ответила AIris</h3><p class="msg out" style="margin-left:0"><span id="q2"></span><small>21:40</small></p><p class="msg in" style="align-self:start"><span id="ans"></span><small>21:40</small></p><div><strong>Вопрос решён до сна</strong><p>Клиент выбирает время, а утром вы видите его в расписании.</p></div></div>
-  </div>
-  <p class="after"><span>Не нашли своё дело? Соберём пример на вашей услуге.</span><a class="link" href="#demo">Рассказать о себе</a></p>
-</section>
+    <section class="band niche" id="primery">
+        <div class="head"><h2>Одна и та же ночь, два исхода</h2>
+            <p class="lead">Выберите дело, похожее на ваше. Диалоги, цены и время здесь придуманы для примера.</p></div>
+        <div class="tabs" id="tabs" role="tablist" aria-label="Вид бизнеса"></div>
+        <div class="vs" id="vs" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+            <div class="no"><h3>Никто не ответил</h3>
+                <p class="msg"><span id="q1"></span><small>21:40</small></p>
+                <p class="silence">11 часов 20 минут тишины</p>
+                <div><strong>Вы открылись в 9:00</strong>
+                    <p id="why"></p></div>
+            </div>
+            <div class="yes"><h3>Ответила AIris</h3>
+                <p class="msg out" style="margin-left:0"><span id="q2"></span><small>21:40</small></p>
+                <p class="msg in" style="align-self:start"><span id="ans"></span><small>21:40</small></p>
+                <div><strong>Вопрос решён до сна</strong>
+                    <p>Клиент выбирает время, а утром вы видите его в расписании.</p></div>
+            </div>
+        </div>
+        <p class="after"><span>Не нашли своё дело? Соберём пример на вашей услуге.</span><a class="link" href="#demo">Рассказать
+            о себе</a></p>
+    </section>
 
-<section class="band result">
-  <div class="head"><h2>Прикиньте, сколько стоит тишина</h2><p class="lead">Подставьте свои числа. Если точных нет, пролистайте чаты за последнюю неделю.</p></div>
-  <div class="calc">
-    <div><h3>Ваша обычная неделя</h3>
-      <label for="cn">Сообщений без ответа за неделю <output id="on" for="cn">10</output></label><input type="range" id="cn" min="1" max="60" value="10">
-      <label for="cp">Какая часть могла бы записаться <output id="op" for="cp">30%</output></label><input type="range" id="cp" min="5" max="80" step="5" value="30">
-      <label for="cc">Остаётся вам с одного заказа после расходов <output id="oc" for="cc">2 500 ₽</output></label><input type="range" id="cc" min="500" max="20000" step="500" value="2500">
-    </div>
-    <div class="sum" aria-live="polite"><p>За месяц проходит мимо</p><output id="money">32 500 ₽</output><p class="rec" id="rec">13 визитов</p><small>Это прикидка по вашим числам, а не наш прогноз. Кто-то из этих людей напишет вам ещё раз.</small></div>
-  </div>
-</section>
+    <section class="band result">
+        <div class="head"><h2>Прикиньте, сколько стоит тишина</h2>
+            <p class="lead">Подставьте свои числа. Если точных нет, пролистайте чаты за последнюю неделю.</p></div>
+        <div class="calc">
+            <div><h3>Ваша обычная неделя</h3>
+                <label for="cn">Сообщений без ответа за неделю
+                    <output id="on" for="cn">10</output>
+                </label><input type="range" id="cn" min="1" max="60" value="10">
+                <label for="cp">Какая часть могла бы записаться
+                    <output id="op" for="cp">30%</output>
+                </label><input type="range" id="cp" min="5" max="80" step="5" value="30">
+                <label for="cc">Остаётся вам с одного заказа после расходов
+                    <output id="oc" for="cc">2 500 ₽</output>
+                </label><input type="range" id="cc" min="500" max="20000" step="500" value="2500">
+            </div>
+            <div class="sum" aria-live="polite"><p>За месяц проходит мимо</p>
+                <output id="money">32 500 ₽</output>
+                <p class="rec" id="rec">13 визитов</p><small>Это прикидка по вашим числам, а не наш прогноз. Кто-то из
+                    этих людей напишет вам ещё раз.</small></div>
+        </div>
+    </section>
 
-<section class="band help">
-  <div class="head"><h2>Считаем визиты, а не сообщения</h2><p class="lead">Красивый счётчик диалогов ничего не доказывает. Берём похожие периоды до и после подключения и сравниваем то, что влияет на вашу кассу.</p></div>
-  <ul class="three">
-    <li><h3>Сколько людей обратилось</h3><p>Все чаты вместе, отдельно в рабочие часы и вне графика.</p></li>
-    <li><h3>Сколько записалось</h3><p>Только подтверждённые визиты. Отмены и ошибки считаем отдельно.</p></li>
-    <li><h3>Сколько пришло</h3><p>Главное число. По нему и видно, стоит ли продолжать.</p></li>
-  </ul>
-</section>
+    <section class="band help">
+        <div class="head"><h2>Считаем визиты, а не сообщения</h2>
+            <p class="lead">Красивый счётчик диалогов ничего не доказывает. Берём похожие периоды до и после подключения
+                и сравниваем то, что влияет на вашу кассу.</p></div>
+        <ul class="three">
+            <li><h3>Сколько людей обратилось</h3>
+                <p>Все чаты вместе, отдельно в рабочие часы и вне графика.</p></li>
+            <li><h3>Сколько записалось</h3>
+                <p>Только подтверждённые визиты. Отмены и ошибки считаем отдельно.</p></li>
+            <li><h3>Сколько пришло</h3>
+                <p>Главное число. По нему и видно, стоит ли продолжать.</p></li>
+        </ul>
+    </section>
 
-<section class="band limits">
-  <div class="head"><h2>Лучше «не знаю», чем красивая выдумка</h2><p class="lead">Опасаться, что ИИ наговорит лишнего, нормально. Поэтому рамки разговора задаём до запуска.</p></div>
-  <ul class="steps3"><li><div class="chat"><p class="msg out">Вы в субботу открыты?</p><p class="msg in">Да, с 10:00 до 18:00. Подобрать вам время?</p></div><div><h3>Знает — отвечает</h3><p>График, адрес, услуги и цены берёт из данных, которые вы утвердили.</p></div></li><li><div class="chat"><p class="msg out">Сделаете скидку, если приеду с другом?</p><p class="msg in">Про такую скидку у меня нет информации. Администратор будет на месте с 9:00, лучше уточнить у него.</p></div><div><h3>Не знает — так и говорит</h3><p>Не обещает от вашего имени того, чего вы не разрешали.</p></div></li><li><div class="chat"><p class="msg out">Кот второй день не ест, что ему дать?</p><p class="msg in">По переписке это не определить, кота должен осмотреть врач. Ближайший приём завтра в 9:20, записать? Если ему станет хуже, не ждите утра и езжайте в круглосуточную клинику.</p></div><div><h3>Не играет во врача</h3><p>Вопросы о здоровье не разбирает, а предлагает приём.</p></div></li></ul>
-  <div class="safe"><div><h3>Правила пишете вы</h3><p>Какие услуги предлагать, какие цены называть, на какие дни не записывать. Без вашего согласия правила не меняем.</p></div><div><h3>Сначала пробный прогон</h3><p>До первого настоящего клиента проводим разговоры в тестовом расписании. Попробуйте запутать AIris сами.</p></div></div>
-</section>
+    <section class="band limits">
+        <div class="head"><h2>Лучше «не знаю», чем красивая выдумка</h2>
+            <p class="lead">Опасаться, что ИИ наговорит лишнего, нормально. Поэтому рамки разговора задаём до
+                запуска.</p></div>
+        <ul class="steps3">
+            <li>
+                <div class="chat"><p class="msg out">Вы в субботу открыты?</p>
+                    <p class="msg in">Да, с 10:00 до 18:00. Подобрать вам время?</p></div>
+                <div><h3>Знает — отвечает</h3>
+                    <p>График, адрес, услуги и цены берёт из данных, которые вы утвердили.</p></div>
+            </li>
+            <li>
+                <div class="chat"><p class="msg out">Сделаете скидку, если приеду с другом?</p>
+                    <p class="msg in">Про такую скидку у меня нет информации. Администратор будет на месте с 9:00, лучше
+                        уточнить у него.</p></div>
+                <div><h3>Не знает — так и говорит</h3>
+                    <p>Не обещает от вашего имени того, чего вы не разрешали.</p></div>
+            </li>
+            <li>
+                <div class="chat"><p class="msg out">Кот второй день не ест, что ему дать?</p>
+                    <p class="msg in">По переписке это не определить, кота должен осмотреть врач. Ближайший приём завтра
+                        в 9:20, записать? Если ему станет хуже, не ждите утра и езжайте в круглосуточную клинику.</p>
+                </div>
+                <div><h3>Не играет во врача</h3>
+                    <p>Вопросы о здоровье не разбирает, а предлагает приём.</p></div>
+            </li>
+        </ul>
+        <div class="safe">
+            <div><h3>Правила пишете вы</h3>
+                <p>Какие услуги предлагать, какие цены называть, на какие дни не записывать. Без вашего согласия правила
+                    не меняем.</p></div>
+            <div><h3>Сначала пробный прогон</h3>
+                <p>До первого настоящего клиента проводим разговоры в тестовом расписании. Попробуйте запутать AIris
+                    сами.</p></div>
+        </div>
+    </section>
 
-<section class="band flow" id="zapusk">
-  <div class="head"><h2>От знакомства до первой ночной записи</h2></div>
-  <ol><li><h3>Разговор</h3><p>Узнаём, как к вам записываются сейчас и где обращения пропадают.</p><div class="art"><b>О чём спросим</b><span>Сколько обращений приходит вне графика</span><span>Какие каналы используете</span><span>Сколько у вас филиалов</span></div></li><li><h3>Проверка системы</h3><p>Смотрим, можно ли подключиться к вашей программе записи и что она позволяет делать.</p><div class="art"><b>Что выясним</b><span>Видно ли свободное время</span><span>Можно ли создать запись</span><span>Чего система не умеет</span></div></li><li><h3>Демо на вашей услуге</h3><p>Собираем пример на вашем прайсе. Вы пишете ему как обычный клиент.</p><div class="art"><p class="msg out">Сколько по времени замена колодок?</p><p class="msg in">Около часа. Завтра свободно в 11:30, подойдёт?</p></div></li><li><h3>Запуск</h3><p>Включаем в ваших чатах, дальше следим, чтобы всё работало.</p><div class="art"><b>После запуска</b><span>Сервис работает на наших серверах</span><span>Следим за его состоянием</span><span>Сравниваем записи до и после</span></div></li></ol>
-</section>
+    <section class="band flow" id="zapusk">
+        <div class="head"><h2>От знакомства до первой ночной записи</h2></div>
+        <ol>
+            <li><h3>Разговор</h3>
+                <p>Узнаём, как к вам записываются сейчас и где обращения пропадают.</p>
+                <div class="art"><b>О чём спросим</b><span>Сколько обращений приходит вне графика</span><span>Какие каналы используете</span><span>Сколько у вас филиалов</span>
+                </div>
+            </li>
+            <li><h3>Проверка системы</h3>
+                <p>Смотрим, можно ли подключиться к вашей программе записи и что она позволяет делать.</p>
+                <div class="art"><b>Что
+                    выясним</b><span>Видно ли свободное время</span><span>Можно ли создать запись</span><span>Чего система не умеет</span>
+                </div>
+            </li>
+            <li><h3>Демо на вашей услуге</h3>
+                <p>Собираем пример на вашем прайсе. Вы пишете ему как обычный клиент.</p>
+                <div class="art"><p class="msg out">Сколько по времени замена колодок?</p>
+                    <p class="msg in">Около часа. Завтра свободно в 11:30, подойдёт?</p></div>
+            </li>
+            <li><h3>Запуск</h3>
+                <p>Включаем в ваших чатах, дальше следим, чтобы всё работало.</p>
+                <div class="art"><b>После запуска</b><span>Сервис работает на наших серверах</span><span>Следим за его состоянием</span><span>Сравниваем записи до и после</span>
+                </div>
+            </li>
+        </ol>
+    </section>
 
-<section class="band chan">
-  <div class="head"><h2>Три входа, одно расписание</h2><p class="lead">Клиент пишет туда, где ему привычнее. Нажмите на канал и посмотрите, куда попадёт запись.</p></div>
-  <div class="net">
-    <div class="hub"><b>Завтра</b><ol id="slots" aria-live="polite"><li><time>10:00</time><span>свободно</span></li><li><time>12:30</time><span>свободно</span></li><li><time>16:00</time><span>свободно</span></li><li><time>18:30</time><span>свободно</span></li></ol></div>
-    <ul id="net"><li><div><h3>MAX</h3><p>Отвечает в чате и предлагает время, не выходя из мессенджера.</p><button type="button" aria-label="Записаться через канал: MAX">Записаться</button></div></li><li><div><h3>Telegram</h3><p>Тот же прайс и те же правила, только в привычной переписке.</p><button type="button" aria-label="Записаться через канал: Telegram">Записаться</button></div></li><li><div><h3>Сайт</h3><p>Подхватывает вопрос, пока человек смотрит страницу с услугой.</p><button type="button" aria-label="Записаться через канал: Сайт">Записаться</button></div></li></ul>
-  </div>
-</section>
+    <section class="band chan">
+        <div class="head"><h2>Три входа, одно расписание</h2>
+            <p class="lead">Клиент пишет туда, где ему привычнее. Нажмите на канал и посмотрите, куда попадёт
+                запись.</p></div>
+        <div class="net">
+            <div class="hub"><b>Завтра</b>
+                <ol id="slots" aria-live="polite">
+                    <li>
+                        <time>10:00</time>
+                        <span>свободно</span></li>
+                    <li>
+                        <time>12:30</time>
+                        <span>свободно</span></li>
+                    <li>
+                        <time>16:00</time>
+                        <span>свободно</span></li>
+                    <li>
+                        <time>18:30</time>
+                        <span>свободно</span></li>
+                </ol>
+            </div>
+            <ul id="net">
+                <li>
+                    <div><h3>MAX</h3>
+                        <p>Отвечает в чате и предлагает время, не выходя из мессенджера.</p>
+                        <button type="button" aria-label="Записаться через канал: MAX">Записаться</button>
+                    </div>
+                </li>
+                <li>
+                    <div><h3>Telegram</h3>
+                        <p>Тот же прайс и те же правила, только в привычной переписке.</p>
+                        <button type="button" aria-label="Записаться через канал: Telegram">Записаться</button>
+                    </div>
+                </li>
+                <li>
+                    <div><h3>Сайт</h3>
+                        <p>Подхватывает вопрос, пока человек смотрит страницу с услугой.</p>
+                        <button type="button" aria-label="Записаться через канал: Сайт">Записаться</button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
 
-<section class="band price" id="smeta">
-  <div><h2>Цену узнаете до начала работ</h2>
-    <p class="lead">Сначала разберёмся в задаче, потом пришлём расчёт. В нём отдельно видно, за что вы платите один раз, а за что каждый месяц.</p>
-    <a class="btn dark" href="#demo">Запросить расчёт</a></div>
-  <div class="bill"><h3>Что будет в смете</h3><ul><li><b>Запуск.</b> Настройка, подключение к вашей системе, пробные разговоры</li><li><b>Сопровождение.</b> Серверы и контроль работы, помесячно</li><li><b>Связь.</b> Расходы на сообщения, отдельной строкой</li></ul><h3 class="sub">От чего зависит сумма</h3><ul><li>Сколько каналов подключаем</li><li>Сколько у вас обращений и филиалов</li><li>Какая программа записи</li></ul></div>
-</section>
+    <section class="band price" id="smeta">
+        <div><h2>Цену узнаете до начала работ</h2>
+            <p class="lead">Сначала разберёмся в задаче, потом пришлём расчёт. В нём отдельно видно, за что вы платите
+                один раз, а за что каждый месяц.</p>
+            <a class="btn dark" href="#demo">Запросить расчёт</a></div>
+        <div class="bill"><h3>Что будет в смете</h3>
+            <ul>
+                <li><b>Запуск.</b> Настройка, подключение к вашей системе, пробные разговоры</li>
+                <li><b>Сопровождение.</b> Серверы и контроль работы, помесячно</li>
+                <li><b>Связь.</b> Расходы на сообщения, отдельной строкой</li>
+            </ul>
+            <h3 class="sub">От чего зависит сумма</h3>
+            <ul>
+                <li>Сколько каналов подключаем</li>
+                <li>Сколько у вас обращений и филиалов</li>
+                <li>Какая программа записи</li>
+            </ul>
+        </div>
+    </section>
 
-<section class="band faq" id="voprosy">
-  <h2>Спрашивают до старта</h2>
-  <div><details open><summary>Это заменит моего администратора?</summary><p>Нет. AIris берёт на себя повторяющиеся вопросы и время, когда людей на месте нет. Встретить гостя, решить спор, договориться об исключении по-прежнему может только человек.</p></details><details><summary>Подойдёт ли AIris к моей программе записи?</summary><p>Зависит от программы: одни позволяют видеть свободное время и создавать запись извне, другие нет. Проверяем это до расчёта сметы и честно говорим, что получится, а что нет.</p></details><details><summary>Клиент поймёт, что переписывается с ИИ?</summary><p>Мы советуем представляться сразу: «Здравствуйте, я виртуальный администратор». Так честнее, и человек быстрее переходит к делу. Текст приветствия утверждаете вы.</p></details><details><summary>Что нужно от нас для старта?</summary><p>Прайс, график, правила записи и список вопросов, которые вам задают чаще всего. Если на бумаге ничего нет, соберём это вместе в разговоре.</p></details><details><summary>Можно начать с одного канала?</summary><p>Да, и часто это разумнее. Например, сначала только Telegram, а остальные подключить, когда станет видно, как сервис работает у вас.</p></details><details><summary>Почему на странице нет цены?</summary><p>Один чат у одного мастера и три канала на пять филиалов — разный объём работы. Короткого разговора хватает, чтобы посчитать смету под вас.</p></details></div>
-</section>
+    <section class="band faq" id="voprosy">
+        <h2>Спрашивают до старта</h2>
+        <div>
+            <details open>
+                <summary>Это заменит моего администратора?</summary>
+                <p>Нет. AIris берёт на себя повторяющиеся вопросы и время, когда людей на месте нет. Встретить гостя,
+                    решить спор, договориться об исключении по-прежнему может только человек.</p></details>
+            <details>
+                <summary>Подойдёт ли AIris к моей программе записи?</summary>
+                <p>Зависит от программы: одни позволяют видеть свободное время и создавать запись извне, другие нет.
+                    Проверяем это до расчёта сметы и честно говорим, что получится, а что нет.</p></details>
+            <details>
+                <summary>Клиент поймёт, что переписывается с ИИ?</summary>
+                <p>Мы советуем представляться сразу: «Здравствуйте, я виртуальный администратор». Так честнее, и человек
+                    быстрее переходит к делу. Текст приветствия утверждаете вы.</p></details>
+            <details>
+                <summary>Что нужно от нас для старта?</summary>
+                <p>Прайс, график, правила записи и список вопросов, которые вам задают чаще всего. Если на бумаге ничего
+                    нет, соберём это вместе в разговоре.</p></details>
+            <details>
+                <summary>Можно начать с одного канала?</summary>
+                <p>Да, и часто это разумнее. Например, сначала только Telegram, а остальные подключить, когда станет
+                    видно, как сервис работает у вас.</p></details>
+            <details>
+                <summary>Почему на странице нет цены?</summary>
+                <p>Один чат у одного мастера и три канала на пять филиалов — разный объём работы. Короткого разговора
+                    хватает, чтобы посчитать смету под вас.</p></details>
+        </div>
+    </section>
 
-<section class="band talk" id="demo">
-  <div><h2>Напишите себе как клиент</h2>
-    <p class="lead">Расскажите, чем занимаетесь и как к вам записываются сейчас. Подготовим пример на одной вашей услуге, а вы проверите его в переписке.</p>
-    <ul class="see"><li><b>Подбор времени</b>на вопрос вашими словами</li><li><b>Подтверждение</b>с датой и часом визита</li><li><b>Запись</b>в тестовом расписании</li></ul>
-    <p class="tg"><a href="https://t.me/AirisBot">@AirisBot</a><span>напишите нам в Telegram</span></p>
-  </div>
-  <!-- Адрес для заявок задаётся в script.js, константа TELEGRAM -->
-  <form id="form">
-    <label class="f" for="name">Как к вам обращаться<input id="name" name="name" autocomplete="name" required></label>
-    <label class="f" for="contact">Куда ответить<input id="contact" name="contact" placeholder="Ник в мессенджере или почта" required></label>
-    <label class="f" for="niche"><span>Чем занимаетесь <em>по желанию</em></span><input id="niche" name="niche" placeholder="Например, шиномонтаж на два поста"></label>
-    <fieldset><legend>Где вам чаще пишут <em>по желанию</em></legend><div class="chips"><label><input type="checkbox" name="ch" value="MAX"><span>MAX</span></label><label><input type="checkbox" name="ch" value="Telegram"><span>Telegram</span></label><label><input type="checkbox" name="ch" value="Сайт"><span>Сайт</span></label></div></fieldset>
-    <!-- Перед публикацией добавьте ссылку на свою политику обработки персональных данных -->
-    <label class="ok" for="agree"><input type="checkbox" id="agree" required><span>Согласен(на) на обработку персональных данных, чтобы со мной связались по этой заявке</span></label>
-    <button class="btn" type="submit">Хочу пример на своей услуге</button>
-    <p id="sent" role="status"></p>
-  </form>
-  <svg class="street day" id="morning" viewBox="0 0 2990 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g transform="translate(755 62)"><path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z" fill="#1c4a96"/><text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 11:30</text><g transform="translate(12 6) scale(.5)"><path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/><path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/><path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/></g></g><g transform="translate(1260 66)"><path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z" fill="#1c4a96"/><text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 18:30</text><g transform="translate(12 6) scale(.5)"><path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/><path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/><path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/></g></g><g transform="translate(1750 44)"><path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z" fill="#1c4a96"/><text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 9:20</text><g transform="translate(12 6) scale(.5)"><path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/><path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/><path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/></g></g><g transform="translate(2215 58)"><path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z" fill="#1c4a96"/><text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 20:00</text><g transform="translate(12 6) scale(.5)"><path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/><path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/><path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/></g></g><rect y="299" width="3000" height="41" fill="var(--road)"/><g class="shop" data-i="0"><rect x="0" y="100" width="220" height="200" fill="var(--wall2)"/><rect x="-4" y="92" width="228" height="12" fill="var(--trim)"/><rect x="22" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="72" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="122" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="172" y="122" width="26" height="32" rx="2" fill="var(--win)"/><rect x="16" y="162" width="188" height="30" rx="4" fill="var(--sign)"/><text x="110.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Пекарня</text><rect x="16" y="198" width="126" height="92" fill="var(--glass)"/><rect x="77" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="152" y="198" width="52" height="102" fill="var(--door)"/><rect x="160" y="208" width="36" height="48" fill="var(--glass)"/><rect x="151" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="178" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M12.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M36.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M61.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M85.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M110.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M134.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M159.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M183.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path class="beam" d="M16 300h126l26 40h-178z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="220" y="50" width="230" height="250" fill="var(--wall)"/><rect x="216" y="42" width="238" height="12" fill="var(--trim)"/><rect x="242" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="295" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="349" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="402" y="72" width="26" height="32" rx="2" fill="var(--win)"/><rect x="242" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="295" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="349" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="402" y="120" width="26" height="32" rx="2" fill="var(--win)"/><rect x="236" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="335.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Аптека</text><rect x="236" y="198" width="136" height="92" fill="var(--glass)"/><rect x="302" y="198" width="4" height="92" fill="var(--wall)"/><rect x="382" y="198" width="52" height="102" fill="var(--door)"/><rect x="390" y="208" width="36" height="48" fill="var(--glass)"/><rect x="381" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="408" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M232.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M257.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M283.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M309.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M335.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M360.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M386.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M412.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M236 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="450" y="120" width="210" height="180" fill="var(--wall2)"/><rect x="446" y="112" width="218" height="12" fill="var(--trim)"/><rect x="466" y="162" width="178" height="30" rx="4" fill="var(--sign)"/><text x="555.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Цветы</text><rect x="466" y="198" width="116" height="92" fill="var(--glass)"/><rect x="522" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="592" y="198" width="52" height="102" fill="var(--door)"/><rect x="600" y="208" width="36" height="48" fill="var(--glass)"/><rect x="591" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="618" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M462.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M485.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M508.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M531.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M555.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M578.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M601.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M624.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path class="beam" d="M466 300h116l26 40h-168z" fill="#ffe59a"/></g><g class="shop" data-i="4"><rect x="660" y="110" width="240" height="190" fill="var(--wall)"/><rect x="656" y="102" width="248" height="12" fill="var(--trim)"/><rect x="676" y="162" width="208" height="30" rx="4" fill="var(--sign)"/><text x="780.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Салон красоты</text><rect x="676" y="198" width="146" height="92" fill="var(--glass)"/><rect x="747" y="198" width="4" height="92" fill="var(--wall)"/><rect x="832" y="198" width="52" height="102" fill="var(--door)"/><rect x="840" y="208" width="36" height="48" fill="var(--glass)"/><rect x="831" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="858" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M672.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M699.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M726.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M753.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M780.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M807.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M834.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M861.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path class="beam" d="M676 300h146l26 40h-198z" fill="#ffe59a"/></g><g class="shop" data-i="2"><rect x="900" y="38" width="230" height="262" fill="var(--wall2)"/><rect x="896" y="30" width="238" height="12" fill="var(--trim)"/><rect x="922" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="975" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1029" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1082" y="60" width="26" height="32" rx="2" fill="var(--win)"/><rect x="922" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="975" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1029" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1082" y="108" width="26" height="32" rx="2" fill="var(--win)"/><rect x="916" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="1015.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Ветклиника</text><rect x="916" y="198" width="136" height="92" fill="var(--glass)"/><rect x="982" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="1062" y="198" width="52" height="102" fill="var(--door)"/><rect x="1070" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1061" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="1088" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M912.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M937.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M963.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M989.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1015.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1040.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1066.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1092.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M916 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop" data-i="1"><rect x="1130" y="115" width="270" height="185" fill="var(--wall)"/><rect x="1126" y="107" width="278" height="12" fill="var(--trim)"/><rect x="1146" y="162" width="238" height="30" rx="4" fill="var(--sign)"/><text x="1265.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Автосервис</text><rect x="1146" y="198" width="176" height="92" fill="var(--glass)"/><rect x="1146" y="224" width="176" height="3" fill="var(--wall)"/><rect x="1146" y="246" width="176" height="3" fill="var(--wall)"/><rect x="1146" y="268" width="176" height="3" fill="var(--wall)"/><rect x="1332" y="198" width="52" height="102" fill="var(--door)"/><rect x="1340" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1331" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="1358" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M1142.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1172.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path d="M1203.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1234.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path d="M1265.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1295.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path d="M1326.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/><path d="M1357.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/><path class="beam" d="M1146 300h176l26 40h-228z" fill="#ffe59a"/></g><g class="shop" data-i="3"><rect x="1400" y="32" width="240" height="268" fill="var(--wall2)"/><rect x="1396" y="24" width="248" height="12" fill="var(--trim)"/><rect x="1422" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1479" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1535" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1592" y="54" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1422" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1479" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1535" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1592" y="102" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1416" y="162" width="208" height="30" rx="4" fill="var(--sign)"/><text x="1520.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Стоматология</text><rect x="1416" y="198" width="146" height="92" fill="var(--glass)"/><rect x="1487" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="1572" y="198" width="52" height="102" fill="var(--door)"/><rect x="1580" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1571" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="1598" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M1412.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1439.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1466.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1493.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1520.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1547.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1574.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1601.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path class="beam" d="M1416 300h146l26 40h-198z" fill="#ffe59a"/></g><g class="shop" data-i="5"><rect x="1640" y="95" width="230" height="205" fill="var(--wall)"/><rect x="1636" y="87" width="238" height="12" fill="var(--trim)"/><rect x="1662" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1715" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1769" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1822" y="117" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1656" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="1755.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Медцентр</text><rect x="1656" y="198" width="136" height="92" fill="var(--glass)"/><rect x="1722" y="198" width="4" height="92" fill="var(--wall)"/><rect x="1802" y="198" width="52" height="102" fill="var(--door)"/><rect x="1810" y="208" width="36" height="48" fill="var(--glass)"/><rect x="1801" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="1828" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M1652.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1677.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1703.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1729.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1755.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1780.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M1806.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M1832.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M1656 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop" data-i="6"><rect x="1870" y="60" width="240" height="240" fill="var(--wall2)"/><rect x="1866" y="52" width="248" height="12" fill="var(--trim)"/><rect x="1892" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1949" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2005" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2062" y="82" width="26" height="32" rx="2" fill="var(--win)"/><rect x="1886" y="162" width="208" height="30" rx="4" fill="var(--sign)"/><text x="1990.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Детский центр</text><rect x="1886" y="198" width="146" height="92" fill="var(--glass)"/><rect x="1957" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="2042" y="198" width="52" height="102" fill="var(--door)"/><rect x="2050" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2041" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="2068" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M1882.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1909.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1936.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M1963.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M1990.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M2017.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path d="M2044.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/><path d="M2071.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/><path class="beam" d="M1886 300h146l26 40h-198z" fill="#ffe59a"/></g><g class="shop" data-i="7"><rect x="2110" y="105" width="220" height="195" fill="var(--wall)"/><rect x="2106" y="97" width="228" height="12" fill="var(--trim)"/><rect x="2126" y="162" width="188" height="30" rx="4" fill="var(--sign)"/><text x="2220.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Фитнес-клуб</text><rect x="2126" y="198" width="126" height="92" fill="var(--glass)"/><rect x="2187" y="198" width="4" height="92" fill="var(--wall)"/><rect x="2262" y="198" width="52" height="102" fill="var(--door)"/><rect x="2270" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2261" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="2288" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M2122.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2146.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M2171.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2195.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M2220.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2244.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path d="M2269.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/><path d="M2293.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/><path class="beam" d="M2126 300h126l26 40h-178z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="2330" y="45" width="230" height="255" fill="var(--wall2)"/><rect x="2326" y="37" width="238" height="12" fill="var(--trim)"/><rect x="2352" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2405" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2459" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2512" y="67" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2352" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2405" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2459" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2512" y="115" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2346" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="2445.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Кафе</text><rect x="2346" y="198" width="136" height="92" fill="var(--glass)"/><rect x="2412" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="2492" y="198" width="52" height="102" fill="var(--door)"/><rect x="2500" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2491" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="2518" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M2342.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2367.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2393.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2419.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2445.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2470.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2496.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2522.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M2346 300h136l26 40h-188z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="2560" y="110" width="210" height="190" fill="var(--wall)"/><rect x="2556" y="102" width="218" height="12" fill="var(--trim)"/><rect x="2576" y="162" width="178" height="30" rx="4" fill="var(--sign)"/><text x="2665.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Оптика</text><rect x="2576" y="198" width="116" height="92" fill="var(--glass)"/><rect x="2632" y="198" width="4" height="92" fill="var(--wall)"/><rect x="2702" y="198" width="52" height="102" fill="var(--door)"/><rect x="2710" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2701" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="2728" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M2572.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2595.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M2618.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2641.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M2665.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2688.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path d="M2711.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/><path d="M2734.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/><path class="beam" d="M2576 300h116l26 40h-168z" fill="#ffe59a"/></g><g class="shop" data-i="0"><rect x="2770" y="65" width="230" height="235" fill="var(--wall2)"/><rect x="2766" y="57" width="238" height="12" fill="var(--trim)"/><rect x="2792" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2845" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2899" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2952" y="87" width="26" height="32" rx="2" fill="var(--win)"/><rect x="2786" y="162" width="198" height="30" rx="4" fill="var(--sign)"/><text x="2885.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Книги</text><rect x="2786" y="198" width="136" height="92" fill="var(--glass)"/><rect x="2852" y="198" width="4" height="92" fill="var(--wall2)"/><rect x="2932" y="198" width="52" height="102" fill="var(--door)"/><rect x="2940" y="208" width="36" height="48" fill="var(--glass)"/><rect x="2931" y="222" width="54" height="17" rx="3" fill="#ffe59a"/><text x="2958" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text><path d="M2782.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2807.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2833.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2859.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2885.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2910.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path d="M2936.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/><path d="M2962.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/><path class="beam" d="M2786 300h136l26 40h-188z" fill="#ffe59a"/></g></svg>
-</section>
+    <section class="band talk" id="demo">
+        <div><h2>Напишите себе как клиент</h2>
+            <p class="lead">Расскажите, чем занимаетесь и как к вам записываются сейчас. Подготовим пример на одной
+                вашей услуге, а вы проверите его в переписке.</p>
+            <ul class="see">
+                <li><b>Подбор времени</b>на вопрос вашими словами</li>
+                <li><b>Подтверждение</b>с датой и часом визита</li>
+                <li><b>Запись</b>в тестовом расписании</li>
+            </ul>
+            <p class="tg"><a href="https://t.me/AirisBot">@AirisBot</a><span>напишите нам в Telegram</span></p>
+        </div>
+        <!-- Адрес для заявок задаётся в script.js, константа TELEGRAM -->
+        <form id="form">
+            <label class="f" for="name">Как к вам обращаться<input id="name" name="name" autocomplete="name"
+                                                                   required></label>
+            <label class="f" for="contact">Куда ответить<input id="contact" name="contact"
+                                                               placeholder="Ник в мессенджере или почта"
+                                                               required></label>
+            <label class="f" for="niche"><span>Чем занимаетесь <em>по желанию</em></span><input id="niche" name="niche"
+                                                                                                placeholder="Например, шиномонтаж на два поста"></label>
+            <fieldset>
+                <legend>Где вам чаще пишут <em>по желанию</em></legend>
+                <div class="chips"><label><input type="checkbox" name="ch"
+                                                 value="MAX"><span>MAX</span></label><label><input type="checkbox"
+                                                                                                   name="ch"
+                                                                                                   value="Telegram"><span>Telegram</span></label><label><input
+                        type="checkbox" name="ch" value="Сайт"><span>Сайт</span></label></div>
+            </fieldset>
+            <!-- Перед публикацией добавьте ссылку на свою политику обработки персональных данных -->
+            <label class="ok" for="agree"><input type="checkbox" id="agree" required><span>Согласен(на) на обработку персональных данных, чтобы со мной связались по этой заявке</span></label>
+            <button class="btn" type="submit">Хочу пример на своей услуге</button>
+            <p id="sent" role="status"></p>
+        </form>
+        <svg class="street day" id="morning" viewBox="0 0 2990 340" preserveAspectRatio="xMidYMax slice"
+             aria-hidden="true">
+            <g transform="translate(755 62)">
+                <path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z"
+                      fill="#1c4a96"/>
+                <text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 11:30</text>
+                <g transform="translate(12 6) scale(.5)">
+                    <path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/>
+                    <path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/>
+                    <path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/>
+                </g>
+            </g>
+            <g transform="translate(1260 66)">
+                <path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z"
+                      fill="#1c4a96"/>
+                <text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 18:30</text>
+                <g transform="translate(12 6) scale(.5)">
+                    <path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/>
+                    <path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/>
+                    <path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/>
+                </g>
+            </g>
+            <g transform="translate(1750 44)">
+                <path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z"
+                      fill="#1c4a96"/>
+                <text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 9:20</text>
+                <g transform="translate(12 6) scale(.5)">
+                    <path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/>
+                    <path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/>
+                    <path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/>
+                </g>
+            </g>
+            <g transform="translate(2215 58)">
+                <path d="M-14-24h92a11 11 0 0 1 11 11v46l-17-14h-86a11 11 0 0 1-11-11v-21a11 11 0 0 1 11-11z"
+                      fill="#1c4a96"/>
+                <text x="48" y="5" text-anchor="middle" font-size="21" fill="#fff">в 20:00</text>
+                <g transform="translate(12 6) scale(.5)">
+                    <path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z" fill="#fff"/>
+                    <path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z" fill="#e4f1ff"/>
+                    <path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z" fill="#5fa8ea"/>
+                </g>
+            </g>
+            <rect y="299" width="3000" height="41" fill="var(--road)"/>
+            <g class="shop" data-i="0">
+                <rect x="0" y="100" width="220" height="200" fill="var(--wall2)"/>
+                <rect x="-4" y="92" width="228" height="12" fill="var(--trim)"/>
+                <rect x="22" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="72" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="122" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="172" y="122" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="16" y="162" width="188" height="30" rx="4" fill="var(--sign)"/>
+                <text x="110.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Пекарня</text>
+                <rect x="16" y="198" width="126" height="92" fill="var(--glass)"/>
+                <rect x="77" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="152" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="160" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="151" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="178" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M12.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M36.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M61.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M85.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M110.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M134.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M159.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M183.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M16 300h126l26 40h-178z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="220" y="50" width="230" height="250" fill="var(--wall)"/>
+                <rect x="216" y="42" width="238" height="12" fill="var(--trim)"/>
+                <rect x="242" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="295" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="349" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="402" y="72" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="242" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="295" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="349" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="402" y="120" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="236" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="335.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Аптека</text>
+                <rect x="236" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="302" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="382" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="390" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="381" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="408" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M232.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M257.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M283.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M309.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M335.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M360.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M386.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M412.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M236 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="450" y="120" width="210" height="180" fill="var(--wall2)"/>
+                <rect x="446" y="112" width="218" height="12" fill="var(--trim)"/>
+                <rect x="466" y="162" width="178" height="30" rx="4" fill="var(--sign)"/>
+                <text x="555.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Цветы</text>
+                <rect x="466" y="198" width="116" height="92" fill="var(--glass)"/>
+                <rect x="522" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="592" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="600" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="591" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="618" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M462.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M485.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M508.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M531.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M555.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M578.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M601.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M624.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M466 300h116l26 40h-168z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="4">
+                <rect x="660" y="110" width="240" height="190" fill="var(--wall)"/>
+                <rect x="656" y="102" width="248" height="12" fill="var(--trim)"/>
+                <rect x="676" y="162" width="208" height="30" rx="4" fill="var(--sign)"/>
+                <text x="780.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Салон красоты</text>
+                <rect x="676" y="198" width="146" height="92" fill="var(--glass)"/>
+                <rect x="747" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="832" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="840" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="831" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="858" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M672.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M699.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M726.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M753.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M780.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M807.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M834.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M861.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M676 300h146l26 40h-198z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="2">
+                <rect x="900" y="38" width="230" height="262" fill="var(--wall2)"/>
+                <rect x="896" y="30" width="238" height="12" fill="var(--trim)"/>
+                <rect x="922" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="975" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1029" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1082" y="60" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="922" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="975" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1029" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1082" y="108" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="916" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1015.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Ветклиника</text>
+                <rect x="916" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="982" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="1062" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1070" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1061" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="1088" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M912.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M937.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M963.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M989.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1015.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1040.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1066.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1092.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M916 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="1">
+                <rect x="1130" y="115" width="270" height="185" fill="var(--wall)"/>
+                <rect x="1126" y="107" width="278" height="12" fill="var(--trim)"/>
+                <rect x="1146" y="162" width="238" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1265.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Автосервис</text>
+                <rect x="1146" y="198" width="176" height="92" fill="var(--glass)"/>
+                <rect x="1146" y="224" width="176" height="3" fill="var(--wall)"/>
+                <rect x="1146" y="246" width="176" height="3" fill="var(--wall)"/>
+                <rect x="1146" y="268" width="176" height="3" fill="var(--wall)"/>
+                <rect x="1332" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1340" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1331" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="1358" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M1142.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1172.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path d="M1203.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1234.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path d="M1265.0 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1295.8 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path d="M1326.5 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw1)"/>
+                <path d="M1357.2 194h30.8v14a15.4 7 0 0 1-30.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1146 300h176l26 40h-228z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="3">
+                <rect x="1400" y="32" width="240" height="268" fill="var(--wall2)"/>
+                <rect x="1396" y="24" width="248" height="12" fill="var(--trim)"/>
+                <rect x="1422" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1479" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1535" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1592" y="54" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1422" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1479" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1535" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1592" y="102" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1416" y="162" width="208" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1520.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Стоматология</text>
+                <rect x="1416" y="198" width="146" height="92" fill="var(--glass)"/>
+                <rect x="1487" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="1572" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1580" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1571" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="1598" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M1412.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1439.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1466.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1493.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1520.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1547.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1574.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1601.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1416 300h146l26 40h-198z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="5">
+                <rect x="1640" y="95" width="230" height="205" fill="var(--wall)"/>
+                <rect x="1636" y="87" width="238" height="12" fill="var(--trim)"/>
+                <rect x="1662" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1715" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1769" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1822" y="117" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1656" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1755.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Медцентр</text>
+                <rect x="1656" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="1722" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="1802" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="1810" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="1801" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="1828" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M1652.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1677.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1703.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1729.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1755.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1780.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M1806.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M1832.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1656 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="6">
+                <rect x="1870" y="60" width="240" height="240" fill="var(--wall2)"/>
+                <rect x="1866" y="52" width="248" height="12" fill="var(--trim)"/>
+                <rect x="1892" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1949" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2005" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2062" y="82" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="1886" y="162" width="208" height="30" rx="4" fill="var(--sign)"/>
+                <text x="1990.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Детский центр</text>
+                <rect x="1886" y="198" width="146" height="92" fill="var(--glass)"/>
+                <rect x="1957" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="2042" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2050" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2041" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="2068" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M1882.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1909.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1936.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M1963.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M1990.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M2017.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path d="M2044.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw1)"/>
+                <path d="M2071.0 194h27.0v14a13.5 7 0 0 1-27.0 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M1886 300h146l26 40h-198z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="7">
+                <rect x="2110" y="105" width="220" height="195" fill="var(--wall)"/>
+                <rect x="2106" y="97" width="228" height="12" fill="var(--trim)"/>
+                <rect x="2126" y="162" width="188" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2220.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Фитнес-клуб</text>
+                <rect x="2126" y="198" width="126" height="92" fill="var(--glass)"/>
+                <rect x="2187" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="2262" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2270" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2261" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="2288" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M2122.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2146.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M2171.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2195.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M2220.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2244.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path d="M2269.0 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw1)"/>
+                <path d="M2293.5 194h24.5v14a12.2 7 0 0 1-24.5 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2126 300h126l26 40h-178z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="2330" y="45" width="230" height="255" fill="var(--wall2)"/>
+                <rect x="2326" y="37" width="238" height="12" fill="var(--trim)"/>
+                <rect x="2352" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2405" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2459" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2512" y="67" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2352" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2405" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2459" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2512" y="115" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2346" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2445.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Кафе</text>
+                <rect x="2346" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="2412" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="2492" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2500" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2491" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="2518" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M2342.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2367.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2393.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2419.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2445.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2470.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2496.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2522.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2346 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="2560" y="110" width="210" height="190" fill="var(--wall)"/>
+                <rect x="2556" y="102" width="218" height="12" fill="var(--trim)"/>
+                <rect x="2576" y="162" width="178" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2665.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Оптика</text>
+                <rect x="2576" y="198" width="116" height="92" fill="var(--glass)"/>
+                <rect x="2632" y="198" width="4" height="92" fill="var(--wall)"/>
+                <rect x="2702" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2710" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2701" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="2728" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M2572.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2595.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M2618.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2641.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M2665.0 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2688.2 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path d="M2711.5 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw1)"/>
+                <path d="M2734.8 194h23.2v14a11.6 7 0 0 1-23.2 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2576 300h116l26 40h-168z" fill="#ffe59a"/>
+            </g>
+            <g class="shop" data-i="0">
+                <rect x="2770" y="65" width="230" height="235" fill="var(--wall2)"/>
+                <rect x="2766" y="57" width="238" height="12" fill="var(--trim)"/>
+                <rect x="2792" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2845" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2899" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2952" y="87" width="26" height="32" rx="2" fill="var(--win)"/>
+                <rect x="2786" y="162" width="198" height="30" rx="4" fill="var(--sign)"/>
+                <text x="2885.0" y="184" text-anchor="middle" font-size="22" fill="var(--signt)">Книги</text>
+                <rect x="2786" y="198" width="136" height="92" fill="var(--glass)"/>
+                <rect x="2852" y="198" width="4" height="92" fill="var(--wall2)"/>
+                <rect x="2932" y="198" width="52" height="102" fill="var(--door)"/>
+                <rect x="2940" y="208" width="36" height="48" fill="var(--glass)"/>
+                <rect x="2931" y="222" width="54" height="17" rx="3" fill="#ffe59a"/>
+                <text x="2958" y="235" text-anchor="middle" font-size="13" fill="#0b1b3d">Открыто</text>
+                <path d="M2782.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2807.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2833.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2859.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2885.0 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2910.8 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path d="M2936.5 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw1)"/>
+                <path d="M2962.2 194h25.8v14a12.9 7 0 0 1-25.8 0z" fill="var(--aw2)"/>
+                <path class="beam" d="M2786 300h136l26 40h-188z" fill="#ffe59a"/>
+            </g>
+        </svg>
+    </section>
 </main>
 
 <footer>
-  <div><a class="logo" href="#top"><svg viewBox="-3 5 66 48" aria-hidden="true"><path d="M29 12h22a9 9 0 0 1 9 9v31L48 42H29a9 9 0 0 1-9-9V21a9 9 0 0 1 9-9z" fill="#b9dcff"/><g transform="translate(46 32) scale(.3)" fill="#ff6f4f" stroke="#0b1b3d" stroke-width="9" stroke-linejoin="round" paint-order="stroke"><path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z"/><path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z"/><path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z"/></g></svg>AIris</a><p>ИИ-администраторы для бизнеса под ключ.</p><p>AI + Iris. В греческих мифах Ирида — вестница богов. Наша AIris носит вести между вами и вашими клиентами.</p></div>
-  <nav aria-label="Ссылки"><a href="#umeet">Что умеет</a><a href="#zapusk">Запуск</a><a href="#smeta">Смета</a><a href="#voprosy">Вопросы</a></nav>
-  <!-- РЕКВИЗИТЫ: добавьте название юрлица или ИП, ИНН, ОГРН -->
-  <p class="legal">© 2026 AIris</p>
+    <div><a class="logo" href="#top">
+        <svg viewBox="-3 5 66 48" aria-hidden="true">
+            <path d="M29 12h22a9 9 0 0 1 9 9v31L48 42H29a9 9 0 0 1-9-9V21a9 9 0 0 1 9-9z" fill="#b9dcff"/>
+            <g transform="translate(46 32) scale(.3)" fill="#ff6f4f" stroke="#0b1b3d" stroke-width="9"
+               stroke-linejoin="round" paint-order="stroke">
+                <path d="M0 0C-22-52-78-84-150-82-128-40-78-6 0 0z"/>
+                <path d="M2 8C-34-26-82-44-132-38-108-6-60 18 2 8z"/>
+                <path d="M4 16C-26-4-62-10-104-2-80 22-40 32 4 16z"/>
+            </g>
+        </svg>
+        AIris</a>
+        <p>ИИ-администраторы для бизнеса под ключ.</p>
+        <p>AI + Iris. В греческих мифах Ирида — вестница богов. Наша AIris носит вести между вами и вашими
+            клиентами.</p></div>
+    <nav aria-label="Ссылки"><a href="#umeet">Что умеет</a><a href="#zapusk">Запуск</a><a href="#smeta">Смета</a><a
+            href="#voprosy">Вопросы</a></nav>
+    <!-- РЕКВИЗИТЫ: добавьте название юрлица или ИП, ИНН, ОГРН -->
+    <p class="legal">© 2026 AIris</p>
 </footer>
 <a class="btn mob hide" id="mob" href="#demo">Попробовать на себе</a>
 <script src="script.js"></script>
