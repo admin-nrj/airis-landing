@@ -42,6 +42,9 @@ pick(0);
 const shops = [...document.querySelectorAll('#night .shop')];
 const show = i => {
   shops.forEach(s => s.classList.toggle('on', +s.dataset.i - 1 === i));
+  // На телефоне улица подъезжает к витрине, которая сейчас светится
+  const lit = shops.find(s => +s.dataset.i - 1 === i), box = lit.querySelector('rect');
+  $('night').style.setProperty('--c', (+box.getAttribute('x') + box.getAttribute('width') / 2) / $('night').viewBox.baseVal.width * 100 + '%');
   $('hAva').textContent = N[i][0][0]; $('hName').textContent = N[i][0];
   const log = $('hLog'); log.replaceChildren(); log.classList.add('anim');
   [['out', N[i][1]], ['in', N[i][3]]].forEach(([c, t]) => {
